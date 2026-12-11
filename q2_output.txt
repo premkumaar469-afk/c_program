@@ -1,0 +1,1 @@
+Enter an integer: Sum of squares of odd digits = 35
