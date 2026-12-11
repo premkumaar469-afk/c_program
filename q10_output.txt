@@ -1,0 +1,4 @@
+Enter number of people: 5
+Enter ages: 25 18 60 35 40
+Ages in descending order:
+60 40 35 25 18 
