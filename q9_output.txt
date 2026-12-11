@@ -1,0 +1,7 @@
+Enter opening balance: 1000
+Enter number of transactions: D 500 
+                              W 200 
+                              W 2000 
+                              D 300
+1500.00 1300.00 Declined 1600.00
+1600.00 800.00 200.00
