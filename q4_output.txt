@@ -1,0 +1,3 @@
+Enter a string: hello world
+Number of vowels = 3
+String without vowels = hll wrld
