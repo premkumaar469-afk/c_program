@@ -1,1 +1,2 @@
-Enter an integer: Sum of squares of odd digits = 35
+Enter an integer:12345
+Sum of squares of odd digits = 35
